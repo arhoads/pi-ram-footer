@@ -1,10 +1,19 @@
 {
   "name": "pi-ram-footer",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "description": "A live macOS and Linux RAM meter in Pi's footer for local models",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arhoads/pi-ram-footer.git"
+  },
   "keywords": ["pi-package", "llama.cpp", "macos", "linux", "ram", "memory", "footer"],
+  "files": ["extensions/"],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "scripts": {
     "test": "node --experimental-strip-types --test"
   },
