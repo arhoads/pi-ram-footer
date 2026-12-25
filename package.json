@@ -1,0 +1,17 @@
+{
+  "name": "pi-ram-footer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A live macOS and Linux RAM meter in Pi's footer for local models",
+  "keywords": ["pi-package", "llama.cpp", "macos", "linux", "ram", "memory", "footer"],
+  "scripts": {
+    "test": "node --experimental-strip-types --test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/pi-ram-footer.ts"]
+  }
+}
