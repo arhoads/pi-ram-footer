@@ -8,16 +8,8 @@ RAM 55% used ▰▰▰▰▰▰▱▱▱▱
 
 ## Install
 
-From npm (once published):
-
 ```sh
 pi install npm:pi-ram-footer
-```
-
-Or install from GitHub:
-
-```sh
-pi install git:github.com/arhoads/pi-ram-footer
 ```
 
 Requires Pi 1.11.0 or later. Run `/reload` after installing.
